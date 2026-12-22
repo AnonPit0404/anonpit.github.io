@@ -535,8 +535,8 @@
 
 <div class="hero" id="hero" style="position:relative;">
   <div class="hero-text">
-    <div class="hero-badge">Открыт к офферам · Удалённо · UTC+7</div>
     <div style="width:390px;text-align:center;">
+      <div class="hero-badge">Открыт к офферам · Удалённо · UTC+7</div>
       <h1>Антон<br><span>Иванчиков</span></h1>
       <div class="hero-role">QA Engineer (Manual + API) → <em>QA Automation</em></div>
     </div>
@@ -795,6 +795,45 @@
     </div>
   </div>
 
+  <div class="real-cases-card" style="margin-top:24px;">
+    <div class="project-header" style="margin-bottom:16px;">
+      <div style="display:flex;align-items:center;gap:16px;">
+        <div style="font-size:24px;">📋</div>
+        <div>
+          <div class="project-title" style="margin-bottom:2px;">QA-отчёт: конструктор виджета 3S.INFO</div>
+          <div style="font-size:13px;color:var(--muted);font-family:'JetBrains Mono',monospace;">Исследовательское тестирование · июнь 2026</div>
+        </div>
+      </div>
+      <a href="https://github.com/AnonPit0404/Test-report-dev.3s.info" class="btn-github" target="_blank">→ GitHub</a>
+    </div>
+    <p style="font-size:14px;color:#94a3b8;line-height:1.6;margin-bottom:20px;">
+      Конструктор виджета «Календарь мероприятий»: 14 сценариев, чек-лист, баг-репорты, сводная таблица дефектов и предложения по улучшению.
+      Safari, iPhone и iPad (Responsive Design Mode), консоль и сеть. Главная находка — тема «Красная» не попадает в сгенерированный код iframe (Critical);
+      ещё — Mixed Content: картинки по HTTP на HTTPS-странице, карточки промокодов пустые.
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px;">
+      <div style="background:var(--tag-bg);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;">
+        <div style="font-size:28px;font-weight:700;font-family:'JetBrains Mono',monospace;color:#ff4d4d;">1</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:4px;">Critical</div>
+      </div>
+      <div style="background:var(--tag-bg);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;">
+        <div style="font-size:28px;font-weight:700;font-family:'JetBrains Mono',monospace;color:#ff8c00;">2</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:4px;">Major</div>
+      </div>
+      <div style="background:var(--tag-bg);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;">
+        <div style="font-size:28px;font-weight:700;font-family:'JetBrains Mono',monospace;color:#ffd700;">2</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:4px;">Minor</div>
+      </div>
+    </div>
+    <div class="exp-tags" style="justify-content:center;">
+      <span class="tag">Exploratory Testing</span>
+      <span class="tag">Bug Reporting</span>
+      <span class="tag">DevTools: Console, Network</span>
+      <span class="tag">Responsive</span>
+      <span class="tag">5 багов</span>
+    </div>
+  </div>
+
 </section>
 
 <hr class="divider">
@@ -823,6 +862,12 @@
   // Антон Иванчиков · QA (Manual + API) → Automation · 2026
 </footer>
 
+
+<script>
+// Open at the top on reload (browser would restore the old scroll position)
+if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+if (!location.hash) { window.scrollTo(0, 0); }
+</script>
 
 <script>
 // Fade in on scroll
