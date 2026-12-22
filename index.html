@@ -674,28 +674,6 @@
       </div>
     </div>
 
-    <div class="exp-card fade-in">
-      <div class="exp-header">
-        <div>
-          <div class="exp-company">Trading Bot Bybit — pet-проект</div>
-          <div class="exp-role">QA Engineer</div>
-        </div>
-        <div class="exp-period">окт 2025 — июн 2026 · 9 мес</div>
-      </div>
-      <p class="exp-desc">
-        Стратегия для Freqtrade (спот, усреднения DCA, частичные тейк-профиты), запуск в Docker. Smoke-чек-лист: подключение к API Bybit, сигналы входа, стоп-лосс, усреднения, тейк-профиты, запись сделок.
-        Через docker logs нашёл ошибку «Invalid precision»: цена стоп-лосса не округлялась по шагу цены биржи — после исправления добавлена проверка шага цены.
-        Проверка сделок SQL-запросами к базе бота (SQLite): несработавший стоп-лосс, усреднения, сумма в открытых сделках.
-      </p>
-      <div class="exp-tags">
-        <span class="tag">Freqtrade</span>
-        <span class="tag">Docker</span>
-        <span class="tag">SQLite</span>
-        <span class="tag">SQL</span>
-        <span class="tag">Bybit API</span>
-        <span class="tag">Python</span>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -715,7 +693,7 @@
         <a href="https://github.com/AnonPit0404/beauty_bot_showcase" class="btn-github" target="_blank">→ GitHub</a>
       </div>
       <p class="project-desc">
-        Telegram-бот для онлайн-записи к мастеру красоты. Клиент выбирает дату через интерактивный календарь — мастер получает готовую запись.
+        Telegram-бот для онлайн-записи к мастеру красоты. Клиент выбирает дату через интерактивный календарь — мастер получает готовую запись. Ботом пользовался мастер для записи клиентов. Код писал с AI (Claude Code): ставил задачи, проверял и тестировал сам. Май — июн 2026.
       </p>
       <ul class="project-features">
         <li>Интерактивный календарь на 2 месяца</li>
@@ -724,6 +702,8 @@
         <li>Панель администратора для мастера</li>
         <li>Защита от Race Condition при двойной записи</li>
         <li>Восстановление напоминаний после перезапуска</li>
+        <li>Освобождение «зависших» броней через 15 минут</li>
+        <li>Ошибки бота — в отдельный Telegram-канал мастера</li>
       </ul>
       <div class="exp-tags">
         <span class="tag">Python</span>
@@ -743,14 +723,16 @@
         <a href="https://github.com/AnonPit0404/trading-bot_Bybit_v2" class="btn-github" target="_blank">→ GitHub</a>
       </div>
       <p class="project-desc">
-        Стратегия для Freqtrade: автоматическая спот-торговля на Bybit с усреднением позиции (DCA) и частичной фиксацией прибыли.
+        Стратегия для Freqtrade: автоматическая спот-торговля на Bybit с усреднением позиции (DCA) и частичной фиксацией прибыли. Запуск в Docker, окт 2025 — июн 2026.
       </p>
       <ul class="project-features">
         <li>Индикаторы: EMA, RSI, ADX, ATR, Stochastic</li>
         <li>DCA: до 3 дозакупок при падении цены (−4.5%, −9%, −16%)</li>
         <li>Стоп-лосс 25%, трейлинг-стоп, тейк-профиты 2.2% → 4.5% → 8%</li>
         <li>Сохранение состояния после перезапуска</li>
-        <li>Чек-лист и SQL-запросы для QA-верификации</li>
+        <li>QA: smoke-чек-лист — подключение к API Bybit, сигналы, стоп-лосс, усреднения, запись сделок</li>
+        <li>QA: через docker logs нашёл «Invalid precision» — цена стоп-лосса не округлялась по шагу цены биржи; добавлена проверка шага</li>
+        <li>QA: проверка сделок SQL-запросами к базе бота (SQLite)</li>
       </ul>
       <div class="exp-tags">
         <span class="tag">Python</span>
@@ -758,6 +740,7 @@
         <span class="tag">Bybit API</span>
         <span class="tag">SQLite</span>
         <span class="tag">Docker</span>
+        <span class="tag">SQL</span>
       </div>
     </div>
   </div>
