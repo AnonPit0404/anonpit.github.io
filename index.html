@@ -530,17 +530,17 @@
 
 <div class="hero" id="hero" style="position:relative;">
   <div class="hero-text">
-    <div class="hero-badge">Открыт к офферам · Офис/Удалёнка · Relocation</div>
+    <div class="hero-badge">Открыт к офферам · Удалённо · UTC+7</div>
     <div style="width:390px;text-align:center;">
       <h1>Антон<br><span>Иванчиков</span></h1>
-      <div class="hero-role">Manual QA Engineer → <em>QA Automation</em></div>
+      <div class="hero-role">QA Engineer (Manual + API) → <em>QA Automation</em></div>
     </div>
     <ul class="hero-list">
       <li>Тестирую веб и iOS — от авторизации до релиза в App Store</li>
       <li>REST API и трафик — Postman, Swagger, Charles Proxy</li>
-      <li>Верифицирую данные через SQL и PostgreSQL</li>
+      <li>Проверяю данные SQL-запросами — PostgreSQL, SQLite</li>
       <li>Восстанавливаю и документирую требования там, где их нет</li>
-      <li>Docker-среда, CI/CD на GitLab CI</li>
+      <li>Финансовая логика — портфель, P&amp;L, мультивалютный учёт</li>
       <li>Автоматизация на Python — pytest, requests, Playwright (в процессе)</li>
     </ul>
     <div class="hero-actions">
@@ -569,9 +569,10 @@
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🔍</div>Charles Proxy</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🛠</div>DevTools</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🐘</div>PostgreSQL</div>
+    <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🗄</div>SQLite</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">📦</div>Docker</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">📋</div>Swagger</div>
-    <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🔀</div>GitLab CI</div>
+    <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🔀</div>GitLab</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">🌿</div>Git</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">📱</div>Android Studio</div>
     <div class="stack-item"><div class="stack-icon" style="background:#1a2535">✈️</div>TestFlight</div>
@@ -600,20 +601,21 @@
           <div class="exp-company">TyrianTrade</div>
           <div class="exp-role">QA Engineer</div>
         </div>
-        <div class="exp-period">июл 2026 — сейчас · 4 мес</div>
+        <div class="exp-period">июл 2026 — сейчас</div>
       </div>
       <p class="exp-desc">
         <strong>Проект.</strong> Социальная торговая платформа: лента и сообщества, маркетплейс, котировки, портфель, торговый терминал, AI-ассистент. Web и iOS.
-        Единственный QA в команде из 7 человек, процесс тестирования выстроен с нуля.<br><br>
-        <strong>Требования и документация.</strong> Восстановление недокументированной бизнес-логики — доверие и анти-фрод, монетизация, уведомления — по интерфейсу, коду и трафику.
-        Спецификации согласованы с продактом и техлидом и используются командой как основная документация. Предложения по доработке модели: принято 23 из 24.<br><br>
-        <strong>API и безопасность.</strong> Проверка на уровне API и трафика (Charles), включая мобильное приложение. Дефекты, невидимые в UI, в том числе утечка данных в ответе API (High).
-        Аутентификация и сессии, права доступа, валидация ввода — находки уровня High и Critical.<br><br>
-        <strong>iOS.</strong> Полный прогон авторизации на реальном устройстве: 2FA, deep link, Apple ID, Google, Face ID.
-        Релизное тестирование TestFlight-сборки по требованиям Apple review: StoreKit Sandbox, подписки, биллинг.<br><br>
-        <strong>AI-ассистент.</strong> Тестирование недетерминированных ответов на уровне поведения системы: полнота и время ответа, обрывы потока, фильтрация, точность списаний по режимам.
-        Выявлены дефекты обработки ответов и биллинга.<br><br>
-        980 тикетов за 4 месяца (693 web, 291 iOS). Внедрил Linear с workflow и лейблами, автороутинг багов в Slack через Zapier, тест-планы, чек-листы покрытия и еженедельную отчётность для техлида и основателя.
+        Единственный QA в команде из 7 человек. QA-процесс выстроил с нуля: Linear (workflow, лейблы), автороутинг багов в Slack через Zapier, тест-планы, чек-листы покрытия, еженедельные отчёты техлиду и основателю.<br><br>
+        <strong>Объём.</strong> 1 600+ задач за 6 месяцев по web и iOS, из них 126 — High и Urgent; отклонено как дубль или «не баг» — 3%.<br><br>
+        <strong>iOS и App Store.</strong> Релизные прогоны TestFlight-сборок по требованиям Apple App Review: StoreKit Sandbox, подписки, биллинг — приложение одобрено Apple и вышло в App Store.
+        Авторизация на реальном устройстве (2FA, deep link, Apple ID, Google, Face ID); главная находка — после сброса пароля web-сессия оставалась активной (High).<br><br>
+        <strong>API и безопасность.</strong> Проверка на уровне API и трафика (Charles Proxy, DevTools), включая мобильное приложение: аутентификация, сессии, права доступа.
+        Нашёл утечку данных автора в ответе API модерации, невидимую в интерфейсе (High).<br><br>
+        <strong>Финансы.</strong> Модуль «Портфель» — 533 задачи за 6 недель: пересчёт доходности, P&amp;L и долей вручную, сверка рыночных данных с первоисточниками.
+        Доказал расчётом, что деньги и бумаги пересчитываются по разным курсам; нашёл обход лимита бесплатного тарифа через копирование портфеля (High).<br><br>
+        <strong>Требования.</strong> Восстановил недокументированную бизнес-логику (доверие и антифрод, монетизация, уведомления) по интерфейсу и трафику; документы согласованы с продактом и техлидом. Предложения по доработке модели: принято 23 из 24.<br><br>
+        <strong>AI-ассистент.</strong> Недетерминированные ответы, обрывы потока, корректность списаний — нашёл списание кредитов за запросы без ответа. Исправления, сделанные с помощью AI, закрываю только после ручного ретеста.<br><br>
+        <strong>Автоматизация.</strong> По своей инициативе — смоук-тест главной страницы на Java + Selenide; тест поймал живую регрессию.
       </p>
       <div class="exp-tags">
         <span class="tag">Web</span>
@@ -621,7 +623,7 @@
         <span class="tag">REST API</span>
         <span class="tag">Charles Proxy</span>
         <span class="tag">Security testing</span>
-        <span class="tag">Requirements</span>
+        <span class="tag">Fintech</span>
         <span class="tag">AI testing</span>
         <span class="tag">Linear</span>
       </div>
@@ -633,22 +635,20 @@
           <div class="exp-company">PointPulse</div>
           <div class="exp-role">Junior QA Engineer</div>
         </div>
-        <div class="exp-period">дек 2025 — июл 2026 · 8 мес</div>
+        <div class="exp-period">янв 2026 — июн 2026 · 6 мес</div>
       </div>
       <p class="exp-desc">
-        Функциональное, регрессионное и исследовательское тестирование коммерческой CRM-системы (веб).
-        API-тестирование в Postman: коллекции, переменные окружения, assertions.
-        Перехват и анализ трафика в Charles Proxy (SSL proxying, подмена запросов).
-        Развёртывание тестовой среды в Docker. Участие в CI/CD на GitLab CI.
+        Web CRM для онлайн-школ: продажа курсов, учёт студентов и их обучения. Команда около 10 человек; пришёл стажёром на полставки, затем работал в команде как junior.
+        Функциональное и регрессионное тестирование web-интерфейса. Проверка API в Postman и Swagger: запросы, статус и тело ответа.
+        Анализ трафика в DevTools и Charles Proxy для локализации дефекта: фронтенд или бэкенд. Задачи из GitLab issue board: баг-репорты и ретест исправлений.
       </p>
       <div class="exp-tags">
+        <span class="tag">Web</span>
         <span class="tag">Postman</span>
-        <span class="tag">Charles Proxy</span>
-        <span class="tag">Docker</span>
-        <span class="tag">GitLab CI</span>
         <span class="tag">Swagger</span>
-        <span class="tag">PostgreSQL</span>
+        <span class="tag">Charles Proxy</span>
         <span class="tag">DevTools</span>
+        <span class="tag">GitLab</span>
       </div>
     </div>
 
@@ -661,9 +661,9 @@
         <div class="exp-period">ноя 2025 — июн 2026 · 8 мес</div>
       </div>
       <p class="exp-desc">
-        Участие в коммерческих тест-циклах веб и мобильных приложений (Android, iOS).
-        Выявил баг безопасности в eGET VPN: бэкенд не валидирует уникальность нового пароля при восстановлении — баг принят платформой.<br><br>
-        Тестирование iOS-приложения через TestFlight (Acpro.Cloud): верификация SDK ВитринаТВ, UI-переходы, жестовая навигация.
+        Коммерческие тест-циклы web- и мобильных приложений (Android) зарубежных продуктов.
+        Выявил баг безопасности в eGET VPN: бэкенд не проверяет уникальность нового пароля при восстановлении — баг принят платформой.<br><br>
+        iOS-приложение Иви (Acpro.Cloud, TestFlight): обновлённый SDK видеоплеера — воспроизведение, качество, субтитры; жестовая навигация (8+ сценариев).
       </p>
       <div class="exp-tags">
         <span class="tag">Android</span>
@@ -680,20 +680,20 @@
           <div class="exp-company">Trading Bot Bybit — pet-проект</div>
           <div class="exp-role">QA Engineer</div>
         </div>
-        <div class="exp-period">окт 2025 — дек 2025 · 3 мес</div>
+        <div class="exp-period">окт 2025 — июн 2026 · 9 мес</div>
       </div>
       <p class="exp-desc">
-        API-тестирование 30+ эндпоинтов биржи Bybit. Выявил Race Condition (асинхронные запросы) и Precision Error (ошибки округления при расчёте профита).
-        Верификация данных в PostgreSQL. Тестирование JSON-конфигов риск-менеджмента на граничные значения (BVA).
-        Работа с Docker-окружением: запуск контейнеров, снятие логов.
+        Стратегия для Freqtrade (спот, усреднения DCA, частичные тейк-профиты), запуск в Docker. Smoke-чек-лист: подключение к API Bybit, сигналы входа, стоп-лосс, усреднения, тейк-профиты, запись сделок.
+        Через docker logs нашёл ошибку «Invalid precision»: цена стоп-лосса не округлялась по шагу цены биржи — после исправления добавлена проверка шага цены.
+        Проверка сделок SQL-запросами к базе бота (SQLite): несработавший стоп-лосс, усреднения, сумма в открытых сделках.
       </p>
       <div class="exp-tags">
-        <span class="tag">Python</span>
-        <span class="tag">Postman</span>
-        <span class="tag">PostgreSQL</span>
+        <span class="tag">Freqtrade</span>
         <span class="tag">Docker</span>
-        <span class="tag">BVA</span>
-        <span class="tag">REST API</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Bybit API</span>
+        <span class="tag">Python</span>
       </div>
     </div>
   </div>
@@ -743,21 +743,21 @@
         <a href="https://github.com/AnonPit0404/trading-bot_Bybit_v2" class="btn-github" target="_blank">→ GitHub</a>
       </div>
       <p class="project-desc">
-        Telegram-бот для мониторинга крипто-торговли на Bybit. Показывает баланс, P&L, статистику по дням — прямо в чате.
+        Стратегия для Freqtrade: автоматическая спот-торговля на Bybit с усреднением позиции (DCA) и частичной фиксацией прибыли.
       </p>
       <ul class="project-features">
-        <li>Команды /balance, /daily, /profit, /status</li>
-        <li>Стратегия Spot DCA с управлением рисками</li>
         <li>Индикаторы: EMA, RSI, ADX, ATR, Stochastic</li>
-        <li>Стоп-лосс, трейлинг-стоп, тейк-профиты</li>
+        <li>DCA: до 3 дозакупок при падении цены (−4.5%, −9%, −16%)</li>
+        <li>Стоп-лосс 25%, трейлинг-стоп, тейк-профиты 2.2% → 4.5% → 8%</li>
+        <li>Сохранение состояния после перезапуска</li>
         <li>Чек-лист и SQL-запросы для QA-верификации</li>
       </ul>
       <div class="exp-tags">
         <span class="tag">Python</span>
-        <span class="tag">Bybit API</span>
-        <span class="tag">PostgreSQL</span>
-        <span class="tag">Docker</span>
         <span class="tag">Freqtrade</span>
+        <span class="tag">Bybit API</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">Docker</span>
       </div>
     </div>
   </div>
